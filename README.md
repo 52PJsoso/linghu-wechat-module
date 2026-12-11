@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/linghu-logo.png" alt="灵狐营销 App 图标" width="128" height="128">
+</p>
+
 # 灵狐营销｜微信 LSPosed 模块
 
 灵狐营销，也叫灵狐，是面向 Android 微信的 Xposed / LSPosed 模块，提供聊天分组、消息防撤回、消息转发、群聊管理、朋友圈工具等功能。本仓库用于介绍模块、下载 APK 和反馈问题，不提供微信安装包。
